@@ -41,7 +41,7 @@ def MK(P,side,mv):
 def EV(P,side):
  a=b=n=0
  for i in range(4):
-  sg=1-(i//2)*2;T=PK if i&1 else PM;v=175 if i&1 else 100
+  sg=1-(i//2)*2;T=PK if i&1 else PM;v=165 if i&1 else 100
   for s in bits(P[i]):n+=1;a+=sg*v;b+=sg*(T[s]if i<2 else-T[31-s])
  return(a+b)if side==0 else-(a+b)
 MATE=100000;TT={};ND=[0]
